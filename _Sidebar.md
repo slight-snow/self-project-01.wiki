@@ -1,0 +1,12 @@
+- [홈](https://github.com/codestates/self-project-01/wiki)
+- 팀
+  - [Stack](https://github.com/codestates/self-project-01/wiki/Stack)
+  - [Team Rules](https://github.com/codestates/self-project-01/wiki/Team-Rules)
+- 기획
+  - [Requirements](https://github.com/codestates/self-project-01/wiki/Requirements)
+  - [DB schema](https://github.com/codestates/self-project-01/wiki/DB-Schema)
+  - [Prototype](https://github.com/codestates/self-project-01/wiki/Prototype)
+  - [Wireframe](https://github.com/codestates/self-project-01/wiki/Wireframe)
+  - [Flow Chart](https://github.com/codestates/self-project-01/wiki/Flow-Chart)
+  - [API Documents](https://github.com/codestates/self-project-01/wiki/API-Documents)
+- [References](https://github.com/codestates/self-project-01/wiki/References)
